@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Fehlerkorrektur B2: Schulnoten</title>
+<meta name="claude:search" content="Interaktive Übungen für Deutsch B2 zur Fehlerkorrektur zum Thema Schulnoten. Typische Fehler korrigieren (Verbposition, Kasus, Präpositionen, Passiv), Konnektoren und Verbindungsadverbien, Präpositionen mit Genitiv, Relativsätze mit was und Genitivpronomen, Passiv.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--mute:#666;--line:#d8d6cf;--acc:#1f5f8b;--accbg:#e4eff7;--ok:#2e7d4f;--okbg:#e0f2e7;--bad:#b3261e;--badbg:#fbe4e2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17181a;--card:#222427;--ink:#ecebe6;--mute:#a3a29b;--line:#3a3c40;--acc:#7fb8e0;--accbg:#22343f;--ok:#6fcf97;--okbg:#1d3326;--bad:#f2a49e;--badbg:#3b2220}}
+:root[data-theme="dark"]{--bg:#17181a;--card:#222427;--ink:#ecebe6;--mute:#a3a29b;--line:#3a3c40;--acc:#7fb8e0;--accbg:#22343f;--ok:#6fcf97;--okbg:#1d3326;--bad:#f2a49e;--badbg:#3b2220}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:14px}
+h1{font-size:1.25rem;margin:.2em 0}
+nav{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:12px}
+nav button{flex:1;min-width:110px;padding:9px 6px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;cursor:pointer;font-size:.82rem}
+nav button.on{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:600}
+nav button.done::after{content:" ✓"}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
+.hide{display:none}
+.hint{background:var(--accbg);padding:10px 14px;border-radius:8px;font-size:.9rem;margin:8px 0}
+.it{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0;background:var(--bg)}
+.it.ok{border-color:var(--ok);background:var(--okbg)}.it.bad{border-color:var(--bad);background:var(--badbg)}
+.wrong{color:var(--bad);font-weight:600}
+input[type=text]{width:100%;padding:9px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;margin:6px 0}
+select{padding:5px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;font-size:.9rem}
+.btn{padding:7px 12px;border:1px solid var(--acc);background:var(--acc);color:var(--bg);border-radius:8px;cursor:pointer;font-size:.88rem;margin:3px 5px 3px 0}
+.btn.g{background:transparent;color:var(--acc)}
+.fb{margin-top:8px;font-weight:600}.sol{font-size:.9rem;margin-top:4px}
+.tag{display:inline-block;font-size:.75rem;background:var(--accbg);color:var(--acc);border-radius:10px;padding:1px 9px;margin-left:6px}
+html{--warn:#a05a00;--warnbg:#fdeccf}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) html{--warn:#f0b86a;--warnbg:#3d3018}}
+:root[data-theme="dark"] html{--warn:#f0b86a;--warnbg:#3d3018}
+.ftg{display:grid;grid-template-columns:1fr 200px;gap:14px;align-items:start;margin:10px 0}
+.fts{position:sticky;top:calc(env(safe-area-inset-top,0px) + 8px);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;font-family:system-ui,sans-serif;font-size:.85rem}
+.ftx{border:1px solid var(--line);border-radius:10px;padding:12px;line-height:1.95;font-size:.98rem}
+.ftx p{margin:.5em 0}
+.ftl{font:600 .72rem/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:16px 0 -4px}
+.ftl:first-child{margin-top:0}
+.ftcat{display:flex;justify-content:space-between;width:100%;margin:3px 0;padding:6px 9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:7px;cursor:pointer;font-size:.82rem}
+.ftcat b{color:var(--acc)}.ftcat.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}.ftcat.on b{color:var(--bg)}
+.ftk{cursor:pointer;border-radius:3px;padding:0 1px}
+.ftk:hover{background:var(--accbg)}
+.ftk.m{background:var(--accbg);box-shadow:inset 0 -2px var(--acc)}
+.ftk.m::after{content:attr(data-tag);font:700 .62rem system-ui,sans-serif;vertical-align:super;color:var(--acc);margin-left:2px}
+.ftk.pd{outline:2px dashed var(--acc)}
+.ftrv .ftk{cursor:default}
+.ftk.ok{background:var(--okbg);box-shadow:inset 0 -2px var(--ok)}
+.ftk.wr{background:var(--warnbg);box-shadow:inset 0 -2px var(--warn)}
+.ftk.ms{background:var(--badbg);box-shadow:inset 0 -2px var(--bad)}
+.ftk.fp{text-decoration:line-through;color:var(--mute);background:none;box-shadow:none}
+.ftk.ok::after,.ftk.wr::after,.ftk.fp::after{color:inherit}
+ins{text-decoration:none;color:var(--ok);font:600 .85rem system-ui,sans-serif;margin-left:3px}
+table{width:100%;border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+td,th{border-bottom:1px solid var(--line);padding:6px 5px;text-align:left;vertical-align:top}
+@media (max-width:680px){.ftg{grid-template-columns:1fr}.fts{order:-1;z-index:5}.ftcs{display:flex;flex-wrap:wrap;gap:4px}.ftcat{width:auto;gap:6px;margin:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Fehlerkorrektur B2 · Thema „Schulnoten“</h1>
+<nav id="nav"></nav>
+<div id="main"></div>
+</div>
+<script>
+var ER=[
+["Wegen dass Schulnoten wichtig sind, lernen viele Schüler mehr.",["Weil Schulnoten wichtig sind, lernen viele Schüler mehr.","Da Schulnoten wichtig sind, lernen viele Schüler mehr."],"Konnektor / Wortwahl","Nach „wegen“ steht ein Nomen. Für einen Nebensatz braucht man einen Konnektor."],
+["Wenn man schlechte Noten bekommen, verliert man oft die Lust zu lernen.",["Wenn man schlechte Noten bekommt, verliert man oft die Lust zu lernen."],"Verbkonjugation","man + 3. Person Singular."],
+["Man ist oft gestresst. Deshalb ich habe Angst vor Prüfungen.",["Man ist oft gestresst. Deshalb habe ich Angst vor Prüfungen."],"Satzbau","Nach einem Verbindungsadverb steht das Verb an Position 2."],
+["Schulnoten informieren nicht gut über die individuelle Fähigkeiten der Schüler.",["Schulnoten informieren nicht gut über die individuellen Fähigkeiten der Schüler."],"Adjektivdeklination","Akkusativ Plural mit bestimmtem Artikel: -en."],
+["Viele Schüler sind sehr kreativ und hat interessanten Hobbys.",["Viele Schüler sind sehr kreativ und haben interessante Hobbys."],"Konjugation / Adjektivendung","Subjekt im Plural; Adjektiv ohne Artikel im Plural: -e."],
+["Trotz den guten Noten haben manche Schüler Angst.",["Trotz der guten Noten haben manche Schüler Angst."],"Präposition + Genitiv","trotz + Genitiv."],
+["Anstatt in Heften zu schreiben, die Schüler benutzen Tablets.",["Anstatt in Heften zu schreiben, benutzen die Schüler Tablets."],"Satzbau","Nach dem Nebensatz (Position 1) folgt das Verb im Hauptsatz."],
+["Obwohl Noten wichtig sind, sie sind nicht alles.",["Obwohl Noten wichtig sind, sind sie nicht alles."],"Satzbau","Hauptsatz nach dem Nebensatz: Verb zuerst."],
+["Die Noten sind schlecht, trotzdem die Schüler lernen weiter.",["Die Noten sind schlecht, trotzdem lernen die Schüler weiter."],"Satzbau","trotzdem = Position 1, Verb auf Position 2."],
+["In Jordanien wird viele Prüfungen geschrieben.",["In Jordanien werden viele Prüfungen geschrieben."],"Passiv","Das Verb „werden“ richtet sich nach dem Subjekt (Plural)."],
+["Die Prüfungen müssen wiederholt.",["Die Prüfungen müssen wiederholt werden."],"Passiv","Modalverb + Partizip II + werden."],
+["Ich frage mich, ob Schulnoten können abgeschafft werden.",["Ich frage mich, ob Schulnoten abgeschafft werden können."],"Passiv im Nebensatz","Im Nebensatz stehen alle Verben am Ende, das konjugierte zuletzt."],
+["Das ist das Beste, das ich in der Schule gelernt habe.",["Das ist das Beste, was ich in der Schule gelernt habe."],"Relativsatz","Nach dem nominalisierten Superlativ steht „was“."],
+["Schüler, die Noten schlecht sind, verlieren oft die Motivation.",["Schüler, deren Noten schlecht sind, verlieren oft die Motivation."],"Relativpronomen im Genitiv","Besitz: deren + Nomen ohne Artikel."],
+["Ich habe oft Angst von den Noten.",["Ich habe oft Angst vor den Noten."],"Präposition","Angst haben vor + Dativ."],
+["Ich interessiere mich nach Naturwissenschaften.",["Ich interessiere mich für Naturwissenschaften."],"Präposition","sich interessieren für + Akkusativ."],
+["Wenn sie nicht bestehen, müssen sie die Prüfung wiedernehmen.",["Wenn sie nicht bestehen, müssen sie die Prüfung wiederholen."],"Wortwahl","Prüfung = wiederholen."],
+["Die Schulnote ist ein wichtige Orientierung.",["Die Schulnote ist eine wichtige Orientierung."],"Genus / Artikel","die Orientierung (feminin)."]
+];
+var GAP={
+"2 Konnektoren":{box:"<b>Position 1</b> (danach Verb): deshalb, daher, deswegen, trotzdem, dennoch, stattdessen, dagegen, hingegen, jedoch · <b>Position 0</b>: aber, doch, sondern, denn · <b>Nebensatz</b> (Verb am Ende): weil, da, obwohl, während, damit, dass, anstatt dass · <b>um … zu</b> bei gleichem Subjekt · <b>zwar … aber</b>.",
+items:[
+["Viele lernen nur für Noten. ___ geht das Interesse am Fach verloren.","Deshalb",["Deshalb","Obwohl","Damit","Anstatt"]],
+["Die Prüfung war sehr schwer. ___ haben fast alle bestanden.","Trotzdem",["Trotzdem","Deshalb","Damit","Weil"]],
+["___ es ihm nicht leichtfällt, lernt er gern.","Obwohl",["Obwohl","Deshalb","Dennoch","Damit"]],
+["Noten motivieren die einen. Andere ___ verlieren dadurch die Lust.","dagegen",["dagegen","deshalb","stattdessen","damit"]],
+["Manche Lehrkräfte geben keine Noten. ___ schreiben sie ausführliche Rückmeldungen.","Stattdessen",["Stattdessen","Deshalb","Obwohl","Damit"]],
+["Man sollte Noten abschaffen, ___ die Schüler weniger Stress haben.","damit",["damit","weil","obwohl","denn"]],
+["Ich lerne jeden Tag, ___ die Prüfung zu bestehen.","um",["um","damit","dass","weil"]],
+["___ haben Noten Vorteile, aber es gibt auch viele Nachteile.","Zwar",["Zwar","Obwohl","Trotzdem","Sondern"]],
+["___ manche Schüler viel lernen, spielen andere nur.","Während",["Während","Deshalb","Außerdem","Trotzdem"]],
+["Anstatt ___ die Schüler nur für Noten lernen, sollten sie sich für das Fach interessieren.","dass",["dass","damit","weil","ob"]],
+["Die Note ist nicht schlecht, ___ sehr gut.","sondern",["sondern","aber","deshalb","obwohl"]]]},
+"3 Präp. + Genitiv":{box:"<b>wegen, trotz, statt / anstelle, während + Genitiv</b>. Maskulin/Neutrum: des (+ -s/-es), Femininum/Plural: der. <b>anstelle von + Dativ</b>. Nach der Präposition steht oft ein Nomen ohne Artikel: <i>trotz guter Noten</i>.",
+items:[
+["___ der Prüfung hat Nia viele Sorgen.","Wegen",["Wegen","Trotz","Statt","Während"]],
+["___ guter Noten bekommt er keinen Studienplatz.","Trotz",["Trotz","Wegen","Statt","Innerhalb"]],
+["___ eines Notenzeugnisses schreiben manche Schulen ausführliche Beurteilungen.","Anstelle",["Anstelle","Wegen","Trotz","Während"]],
+["___ des Schuljahres gibt es mehrere Prüfungen.","Während",["Während","Trotz","Wegen","Statt"]],
+["Trotz ___ guten Noten haben manche Schüler Angst.","der",["der","den","die","dem"]],
+["Wegen ___ Prüfung lernt sie jeden Abend.","der",["der","die","den","dem"]],
+["Wegen des ___ Drucks haben viele Stress.","hohen",["hohen","hoher","hoch","hohem"]],
+["Anstelle ___ Heften werden Tablets benutzt.","von",["von","des","der","den"]]]},
+"4 Relativsätze":{box:"<b>was</b> nach alles, etwas, nichts, vieles, das Beste/Schönste (nominalisierter Superlativ) und bei Bezug auf einen ganzen Satz. <b>wo(r) + Präposition</b> bei Verben mit Präposition (womit, worüber, wofür). <b>Genitiv</b>: dessen (m/n), deren (f/Pl) + Nomen ohne Artikel.",
+items:[
+["Das ist etwas, ___ mir viel Spaß macht.","was",["was","das","wo","wer"]],
+["Alles, ___ man in der Schule lernt, ist nützlich.","was",["was","das","dass","wie"]],
+["Das Beste, ___ ich in der Schule gelernt habe, ist Selbstständigkeit.","was",["was","das","dass","wo"]],
+["Schüler, ___ Noten schlecht sind, verlieren oft die Lust.","deren",["deren","dessen","die","denen"]],
+["Ein Schüler, ___ Eltern sehr streng sind, hat oft Angst.","dessen",["dessen","deren","der","dem"]],
+["Ich musste viel lernen, ___ sehr anstrengend war.","was",["was","das","wo","wer"]],
+["Das ist etwas, ___ wir großen Erfolg haben können.","womit",["womit","was","wovon","mit das"]],
+["Es gibt vieles, ___ sich Schüler Sorgen machen.","worüber",["worüber","wofür","woran","womit"]]]},
+"5 Passiv":{box:"<b>Präsens</b>: werden + Partizip II · <b>Präteritum</b>: wurde/wurden + Partizip II · <b>Perfekt</b>: ist/sind + Partizip II + worden · <b>Modalverb</b>: können/müssen/sollen + Partizip II + werden · <b>Nebensatz</b>: …, dass Noten abgeschafft werden können. Handelnde Person: von + Dativ.",
+items:[
+["In vielen Ländern ___ Schulnoten von 1 bis 6 vergeben.","werden",["werden","wird","sind","wurde"]],
+["Die Prüfung ___ gestern von allen Schülern geschrieben.","wurde",["wurde","wird","ist","wurden"]],
+["Die Noten ___ bereits veröffentlicht worden.","sind",["sind","werden","wurden","haben"]],
+["Schulnoten ___ nicht einfach abgeschafft werden.","können",["können","werden","sind","haben"]],
+["Ich glaube, dass die Aufgaben nicht richtig ___.","korrigiert werden",["korrigiert werden","werden korrigiert","korrigiert wurden werden","sind korrigiert werden"]],
+["Die Leistungen ___ von den Lehrkräften bewertet.","werden",["werden","wird","worden","sind"]],
+["Der Test musste wiederholt ___.","werden",["werden","worden","geworden","wird"]]]}};
+var TABS=["1 Fehler korrigieren"].concat(Object.keys(GAP)).concat(["6 Fehlertext"]),nav=document.getElementById("nav"),main=document.getElementById("main"),done={};
+function norm(s){return s.toLowerCase().replace(/[.,;:!?„“"]/g," ").replace(/\s+/g," ").trim()}
+function opts(l){return '<option value="">…</option>'+l.map(function(o){return '<option>'+o+'</option>'}).join("")}
+function show(n){Array.prototype.forEach.call(nav.children,function(b,i){b.classList.toggle("on",i===n)});window.scrollTo(0,0);n===0?errTab():n===TABS.length-1?ftTab(n):gapTab(n)}
+function errTab(){main.innerHTML='<div class="card"><p>Jeder Satz enthält <b>einen Fehler</b>. Schreiben Sie den korrekten Satz.</p><div class="hint">Tipp: Die Fehlerart kann man sich mit „Hinweis“ anzeigen lassen.</div>'+ER.map(function(e,i){return '<div class="it" id="e'+i+'"><span class="wrong">✗ '+e[0]+'</span><input type="text" id="i'+i+'" placeholder="Korrekter Satz …" autocomplete="off" spellcheck="false"><button class="btn" data-c="'+i+'">Prüfen</button><button class="btn g" data-h="'+i+'">Hinweis</button><button class="btn g" data-s="'+i+'">Lösung</button><div class="fb" id="f'+i+'"></div></div>'}).join("")+'<button class="btn" id="all">Alle prüfen</button><div class="fb" id="tot"></div></div>';
+main.onclick=function(ev){var d=ev.target.dataset,i;if(d.c!==undefined){chk(+d.c)}else if(d.h!==undefined){i=+d.h;$f(i).innerHTML='<span class="tag">'+ER[i][2]+'</span>'}else if(d.s!==undefined){i=+d.s;$f(i).innerHTML='<div class="sol">✓ '+ER[i][1][0]+'<br><i>'+ER[i][3]+'</i></div>'}else if(ev.target.id==="all"){var n=0;ER.forEach(function(e,j){if(chk(j))n++});var t=document.getElementById("tot");t.textContent=n+" von "+ER.length+" richtig";t.style.color=n===ER.length?"var(--ok)":"var(--bad)";if(n===ER.length){nav.children[0].classList.add("done")}}}}
+function $f(i){return document.getElementById("f"+i)}
+function chk(i){var v=norm(document.getElementById("i"+i).value),ok=ER[i][1].some(function(a){return norm(a)===v}),el=document.getElementById("e"+i);el.className="it "+(ok?"ok":"bad");$f(i).innerHTML=ok?'<span style="color:var(--ok)">Richtig ✓</span><span class="tag">'+ER[i][2]+'</span>':'<span style="color:var(--bad)">Noch nicht ganz. Prüfen Sie Verbposition, Endungen und Kasus.</span>';return ok}
+function gapTab(n){var k=TABS[n],G=GAP[k];main.innerHTML='<div class="card"><div class="hint">'+G.box+'</div>'+G.items.map(function(it,i){return '<div class="it" id="g'+i+'">'+it[0].replace("___",'<select>'+opts(it[2])+'</select>')+'<div class="sol" id="gs'+i+'"></div></div>'}).join("")+'<button class="btn" id="gc">Prüfen</button><div class="fb" id="gt"></div></div>';
+main.onclick=function(ev){if(ev.target.id!=="gc")return;var c=0;G.items.forEach(function(it,i){var el=document.getElementById("g"+i),ok=el.querySelector("select").value===it[1];if(ok)c++;el.className="it "+(ok?"ok":"bad");document.getElementById("gs"+i).textContent=ok?"":"Richtig wäre: "+it[1]});var t=document.getElementById("gt");t.textContent=c+" von "+G.items.length+" richtig"+(c===G.items.length?" – sehr gut! ✓":"");t.style.color=c===G.items.length?"var(--ok)":"var(--bad)";if(c===G.items.length)nav.children[n].classList.add("done")}}
+var $=function(i){return document.getElementById(i)};
+var M={},act=null,pend=null,rev=false;
+var FTHTML=`<div class="card">
+<h1>6 · Fehlertext korrigieren</h1>
+<p>Ein Schülertext zum Thema „Schulnoten – notwendig oder nicht?“ enthält typische Fehler.</p>
+<div class="hint"><b>So geht’s:</b> Wählen Sie am Rand die <b>Fehlerart</b> und klicken Sie dann auf das falsche Wort oder die falsche Wortgruppe. Es geht auch umgekehrt: erst das Wort anklicken, dann die Fehlerart wählen. Noch einmal auf ein markiertes Wort klicken entfernt die Markierung. <b>Fehlt ein Wort</b> (Auslassung), markieren Sie das Wort <i>nach</i> der Lücke. Der Text enthält <b id="ftn"></b> Fehler. Die Lösung sehen Sie ganz unten.</div>
+<div class="ftg"><div class="ftx" id="ftx"></div><div class="fts"><div style="margin-bottom:4px"><b>Fehlerart</b> <span id="ftc" style="float:right"></span></div><div class="ftcs" id="ftcs"></div></div></div>
+<button class="btn" id="ftsol">Lösung anzeigen</button><button class="btn g" id="ftrst">Zurücksetzen</button>
+<div id="ftres"></div>
+</div>`;
+function ftTab(n){main.onclick=null;main.innerHTML=FTHTML;
+
+var CAT=[['Auslassung','A'],['Kasus','K'],['Genus','G'],['Rechtschreibung','R'],['Adjektivdeklination','Adj'],['Verbposition','VP'],['Verbkonjugation','VK'],['Satzbau','SB'],['Satzverbindung','SV'],['Zeichensetzung','Z'],['Relativsatz','Rel'],['Wortwahl','WW'],['Präposition','Präp'],['Passiv','Pass']],AB={};
+CAT.forEach(function(c){AB[c[0]]=c[1]});
+var T=[
+['Einleitung','Ein aktuelles Thema, {der|Relativsatz|das} in der Gesellschaft oft diskutiert wird, ist die Frage, ob Schulnoten notwendig {sein|Verbkonjugation|sind}. Im Vergleich {mit|Präposition|zu} früher stehen Schülerinnen und Schüler heute unter {großen|Adjektivdeklination|großem} Leistungsdruck.'],
+['Überleitung','Bevor ich meine Meinung darlege, möchte ich auf die wichtigsten {Informationnen|Rechtschreibung|Informationen} der Grafik eingehen.'],
+['Grafikbeschreibung','{Der|Genus|Die} Grafik liefert Informationen darüber, was Lehrkräfte {Schulnoten|Auslassung|über Schulnoten} denken. Die Angaben erfolgen in Prozent. Den ersten Platz belegt die Meinung, dass Schulnoten motivieren: Das sagt knapp die Hälfte der Befragten. Mehr als zwei Fünftel finden, dass Schulnoten nicht notwendig sind. Im Gegensatz dazu hält nur knapp {einen|Kasus|ein} Fünftel Schulnoten zur Disziplinierung für notwendig. Aus der Grafik kann man schließen, {weil|Satzverbindung|dass} die Meinungen der Lehrkräfte sehr unterschiedlich sind.'],
+['Vor- und Nachteile','Für Schulnoten spricht vor allem, dass sie die Leistungen vergleichbar machen. {Außerdem Schülerinnen und Schüler werden|Verbposition|Außerdem werden Schülerinnen und Schüler} durch gute Noten motiviert, weil sie sehen, dass sich ihre Anstrengung {bezahlt|Wortwahl|lohnt}. Gegen Schulnoten spricht {jedoch dass|Zeichensetzung|jedoch, dass} viele Lernende unter Druck stehen. Wegen {schlechten|Kasus|schlechter} Noten verlieren manche die Freude am Lernen, {das|Relativsatz|was} sich negativ auf ihre Entwicklung auswirkt.'],
+['Aussage, Zustimmung und Meinung','In der Aussage steht, dass Schulnoten nicht gut über die individuellen Fähigkeiten informieren. Ich stimme {diese|Kasus|dieser} Aussage größtenteils zu, da eine Note nur das Ergebnis einer Prüfung {zeigen|Verbkonjugation|zeigt}. Ein Schüler, {deren|Relativsatz|dessen} Stärken im {kreative|Adjektivdeklination|kreativen} Bereich liegen, wird durch Noten kaum wahrgenommen. Meiner Meinung {sollten|Auslassung|nach sollten} deshalb zusätzlich {ausfürliche|Rechtschreibung|ausführliche} Rückmeldungen {geben|Passiv|gegeben werden}.'],
+['Situation im Heimatland','In meinem Heimatland Jordanien ist {der|Genus|die} Situation anders. {Dort die Noten entscheiden|Satzbau|Dort entscheiden die Noten} darüber, welches Fach man {darf studieren|Verbposition|studieren darf}, {deshalb viele Eltern setzen|Verbposition|deshalb setzen viele Eltern} ihre Kinder unter großen Druck.'],
+['Zusammenfassung','Zusammenfassend lässt sich sagen, dass Schulnoten Vor- und Nachteile haben. Anstatt nur auf Noten {achten|Auslassung|zu achten}, sollte man auch die persönlichen Stärken der Lernenden {erhöhen|Wortwahl|fördern}.']];
+var RE=/\{([^|{}]+)\|([^|{}]+)\|([^|{}]+)\}/g,U=[],html='';
+function tk(id,t){return `<span class='ftk' data-id='${id}'>${t}</span>`}
+T.forEach(function(p){html+=`<div class='ftl'>${p[0]}</div><p>`;var last=0,m,s=p[1];
+function plain(x){x.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){html+=' ';return}if(/^[.,;:!?„“]+$/.test(t)){html+=t;return}var id=U.length;U.push({t:t,e:null});html+=tk(id,t)})}
+RE.lastIndex=0;while((m=RE.exec(s))){plain(s.slice(last,m.index));var id=U.length;U.push({t:m[1],e:{type:m[2],fix:m[3]}});html+=tk(id,m[1]);last=RE.lastIndex}
+plain(s.slice(last));html+='</p>'});
+var N=U.filter(function(u){return u.e}).length;$('ftn').textContent=N;
+var box=$('ftx'),cats=$('ftcs'),res=$('ftres');box.innerHTML=html;
+cats.innerHTML=CAT.map(function(c){return `<button class='ftcat' data-c='${c[0]}'>${c[0]} <b>${c[1]}</b></button>`}).join('');
+function paint(){Array.prototype.forEach.call(box.querySelectorAll('.ftk'),function(el){var id=el.dataset.id;el.className='ftk'+(M[id]?' m':'')+(pend==id?' pd':'');if(M[id])el.setAttribute('data-tag',AB[M[id]]);else el.removeAttribute('data-tag')});
+Array.prototype.forEach.call(cats.children,function(b){b.classList.toggle('on',b.dataset.c===act)});
+$('ftc').textContent=Object.keys(M).length+' markiert'}
+box.onclick=function(e){if(rev)return;var el=e.target.closest('.ftk');if(!el)return;var id=el.dataset.id;
+if(M[id]&&(!act||act===M[id])){delete M[id]}else if(act){M[id]=act}else{pend=pend==id?null:id}paint()};
+cats.onclick=function(e){if(rev)return;var b=e.target.closest('.ftcat');if(!b)return;var c=b.dataset.c;
+if(pend!==null){M[pend]=c;pend=null}else{act=act===c?null:c}paint()};
+$('ftrst').onclick=function(){M={};act=null;pend=null;rev=false;box.classList.remove('ftrv');box.innerHTML=html;res.innerHTML='';$('ftsol').disabled=false;nav.children[5].classList.remove('done');paint()};
+$('ftsol').onclick=function(){
+rev=true;this.disabled=true;box.classList.add('ftrv');var good=0,wt=0,miss=0,fp=0,rows='';
+Array.prototype.forEach.call(box.querySelectorAll('.ftk'),function(el){var id=el.dataset.id,u=U[id],mk=M[id],cls='ftk',st='';
+if(u.e){if(mk===u.e.type){cls+=' ok m';good++;st='✓ richtig'}else if(mk){cls+=' wr m';wt++;st='Fehlerart falsch (Sie: '+mk+')'}else{cls+=' ms';miss++;st='übersehen'}
+el.className=cls;if(mk)el.setAttribute('data-tag',AB[mk]);el.insertAdjacentHTML('afterend','<ins>→ '+u.e.fix+'</ins>');
+rows+='<tr><td>'+u.t+'</td><td><b>'+u.e.fix+'</b></td><td>'+u.e.type+'</td><td>'+st+'</td></tr>'}
+else if(mk){el.className='ftk fp m';fp++;el.setAttribute('data-tag','kein Fehler')}else{el.className='ftk'}});
+var fix=T.map(function(p){return '<p>'+p[1].replace(RE,'$3')+'</p>'}).join('');
+res.innerHTML=`<div class='hint' style='margin-top:10px'><b>Auswertung:</b> ${good} von ${N} Fehlern richtig erkannt und richtig benannt · ${wt} erkannt, aber falsche Fehlerart · ${miss} übersehen · ${fp} korrekte Wörter markiert.<br><span style='color:var(--ok)'>grün</span> = richtig, <span style='color:var(--warn)'>orange</span> = Fehlerart falsch, <span style='color:var(--bad)'>rot</span> = übersehen, durchgestrichen = kein Fehler.</div><h2>Alle Fehler und Korrekturen</h2><div style='overflow-x:auto'><table><tr><th>Fehler</th><th>Korrektur</th><th>Fehlerart</th><th>Ihr Ergebnis</th></tr>${rows}</table></div><h2>Korrigierter Text</h2><div style='background:var(--okbg);border-radius:8px;padding:6px 14px'>${fix}</div><h2>Nützliche Redemittel aus dem Text</h2><div class='hint'><b>Einleitung:</b> Ein aktuelles Thema, das … diskutiert wird, ist … · Im Vergleich zu früher …<br><b>Überleitung:</b> Bevor ich meine Meinung darlege, möchte ich auf … eingehen.<br><b>Grafik:</b> Die Grafik liefert Informationen darüber, was … · Den ersten Platz belegt … · Im Gegensatz dazu … · Aus der Grafik kann man schließen, dass …<br><b>Vor- und Nachteile:</b> Für … spricht vor allem, dass … · Gegen … spricht, dass … · Wegen … (+ Gen.)<br><b>Aussage / Meinung:</b> In der Aussage steht, dass … · Ich stimme der Aussage größtenteils zu, da … · Meiner Meinung nach sollten …<br><b>Heimatland:</b> In meinem Heimatland ist die Situation anders. · Dort entscheiden … darüber, ob …<br><b>Zusammenfassung:</b> Zusammenfassend lässt sich sagen, dass … · Anstatt … zu …, sollte man …</div><h2>Textmuster (B2)</h2><p class='hint'>So könnte ein guter Text zur Aufgabe aussehen. Achten Sie auf den Aufbau, die Redemittel und die Konnektoren.</p><div style='border:1px solid var(--line);border-radius:10px;padding:6px 16px;line-height:1.8;background:var(--card)'><div class='ftl'>Einleitung</div><p>Kaum ein Thema wird in Schulen und in der Politik so oft diskutiert wie die Frage, ob Noten wirklich notwendig sind. Im Vergleich zu früher ist der Leistungsdruck für Lernende deutlich gestiegen, deshalb gewinnt diese Diskussion immer mehr an Bedeutung.</p><div class='ftl'>Überleitung</div><p>Bevor ich meine Meinung begründe, möchte ich kurz die wichtigsten Informationen der Grafik zusammenfassen.</p><div class='ftl'>Grafikbeschreibung</div><p>Die Grafik zeigt in Form eines Balkendiagramms, was Lehrkräfte über Schulnoten denken. Die Angaben erfolgen in Prozent. Am häufigsten, nämlich von rund der Hälfte der Befragten, wird genannt, dass Noten motivieren. Etwas weniger, aber immer noch mehr als zwei Fünftel, halten Noten für überflüssig. Rund ein Drittel ist der Ansicht, dass Noten die Freude am Lernen verringern, während nur etwa ein Fünftel sie für ein notwendiges Mittel der Disziplinierung hält. Insgesamt wird deutlich, dass die Meinungen der Lehrkräfte geteilt sind.</p><div class='ftl'>Vor- und Nachteile</div><p>Ein großer Vorteil von Noten ist, dass sie Leistungen vergleichbar machen und den Lernenden eine klare Rückmeldung geben. Außerdem können sie motivieren, weil man sieht, dass sich Anstrengung auszahlt. Ein negativer Aspekt besteht allerdings darin, dass viele Schülerinnen und Schüler nur noch für die Note lernen, anstatt sich für das Fach zu interessieren. Hinzu kommt, dass schlechte Noten das Selbstvertrauen schwächen können, was langfristig zu Angst und Stress führen kann.</p><div class='ftl'>Aussage, Zustimmung und Meinung</div><p>In der Aussage wird behauptet, dass Noten zwar die Leistung messen, aber wenig über die individuellen Fähigkeiten verraten. Dieser Aussage stimme ich größtenteils zu. Eine Note zeigt nämlich nur, wie gut jemand an einem bestimmten Tag eine Prüfung geschrieben hat. Kreativität, Teamfähigkeit oder Ausdauer, die im Berufsleben mindestens genauso wichtig sind, werden dabei nicht berücksichtigt. Meiner Meinung nach sollten Noten deshalb nicht abgeschafft, sondern durch ausführliche Rückmeldungen ergänzt werden. Auf diese Weise erfahren die Lernenden, wo ihre Stärken liegen, und die Lehrkräfte können sie gezielter fördern.</p><div class='ftl'>Situation im Heimatland</div><p>In meinem Heimatland Jordanien ist die Situation ähnlich, aber noch strenger. Dort entscheidet die Abschlussnote darüber, welches Fach man studieren darf. Deshalb setzen viele Eltern ihre Kinder unter großen Druck, was die Situation zusätzlich verschärft.</p><div class='ftl'>Zusammenfassung</div><p>Zusammenfassend lässt sich sagen, dass Schulnoten sowohl Vor- als auch Nachteile haben. Anstatt sie völlig abzuschaffen, sollte man sie sinnvoll ergänzen, damit auch die persönlichen Stärken der Lernenden gefördert werden.</p></div>`;
+nav.children[5].classList.add('done');res.scrollIntoView({behavior:'smooth'})};
+paint();
+if(rev){rev=false;$('ftsol').onclick.call($('ftsol'))}
+}
+TABS.forEach(function(t,i){var b=document.createElement("button");b.textContent=t;b.onclick=function(){show(i)};nav.appendChild(b)});
+show(0);
+</script>
+</body>
+</html>
